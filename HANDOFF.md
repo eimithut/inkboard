@@ -54,9 +54,9 @@ Drei Blätter, zwei Mappen:
 
 | Blatt | ID | Elemente | Theme | Mappe |
 | --- | --- | ---: | --- | --- |
-| Launch-Plan | `launch-plan-eb14` | 9 | dunkel | Research |
-| Skizzenbrett | `skizzenbrett-1226` | 10 | dunkel | keine |
-| Willkommen | `willkommen-b441` | 8 | hell | keine |
+| Launch-Woche | `launch-plan-eb14` | 11 | dunkel | Produkt |
+| Studio-Notizen | `skizzenbrett-1226` | 9 | hell | keine |
+| Willkommen | `willkommen-b441` | 10 | hell | keine |
 
 Mappen: `Produkt` (`we33719dc`), `Research` (`w31966ef2`).
 

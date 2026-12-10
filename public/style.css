@@ -4009,3 +4009,9 @@ button:focus-visible,
   .invite-row .revoke { margin-left: 0; }
   .invite-row .revoke:first-of-type { margin-left: auto; }
 }
+
+/* Task checkboxes sit on pastel note cards, not on the paper surface. */
+.el-note .body .box {
+  background: rgba(255, 255, 255, 0.42);
+  border-color: rgba(27, 29, 35, 0.45);
+}

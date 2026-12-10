@@ -5,178 +5,196 @@ theme: "light"
 workspace: ""
 tools: ["select","pen","note","text","rect","ellipse","arrow","frame","sticker","eraser"]
 reactions: true
-created: "2026-12-09T19:10:58.304Z"
-updated: "2026-12-09T21:10:39.932Z"
-rev: 14
+created: "2026-12-10T19:00:00.000Z"
+updated: "2026-12-10T19:00:00.000Z"
+rev: 1
 ---
 # Willkommen
 
-Gemeinsames Blatt von Mensch und Agent. Der Block unten ist die Zeichenfläche;
-er lässt sich mit jedem Texteditor oder Agenten direkt bearbeiten.
+Ein gemeinsames Blatt für Mensch und Agent.
 
 ```board
 {
  "version": 1,
  "elements": [
   {
-   "id": "demo-rect",
+   "id": "wl-head",
+   "type": "text",
+   "author": "user",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 90,
+   "y": 80,
+   "w": 520,
+   "h": 70,
+   "text": "## Willkommen\n**Ein gemeinsames Blatt für Mensch und Agent.**",
+   "size": 20,
+   "color": "ink"
+  },
+  {
+   "id": "wl-rect",
    "type": "rect",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
+   "created": "2026-12-10T19:00:00.000Z",
    "x": 120,
-   "y": 160,
+   "y": 220,
    "w": 250,
    "h": 150,
    "color": "ink",
-   "fill": "none",
-   "width": 2
+   "width": 2,
+   "fill": "none"
   },
   {
-   "id": "demo-text-a",
+   "id": "wl-a",
    "type": "text",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
+   "created": "2026-12-10T19:00:00.000Z",
    "x": 152,
-   "y": 192,
+   "y": 252,
    "w": 190,
-   "h": 80,
-   "color": "ink",
+   "h": 70,
    "text": "**Session**\nMensch + Agent",
-   "size": 18
+   "size": 20,
+   "color": "ink"
   },
   {
-   "id": "demo-arrow",
+   "id": "wl-arrow",
    "type": "arrow",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
+   "created": "2026-12-10T19:00:00.000Z",
    "x": 370,
-   "y": 235,
+   "y": 295,
    "x2": 515,
-   "y2": 235,
+   "y2": 295,
    "color": "ink",
    "width": 2
   },
   {
-   "id": "demo-text-b",
+   "id": "wl-b",
    "type": "text",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
+   "created": "2026-12-10T19:00:00.000Z",
    "x": 535,
-   "y": 208,
+   "y": 268,
    "w": 200,
-   "h": 80,
-   "color": "ink",
+   "h": 70,
    "text": "**Blatt**\nMarkdown + Tinte",
-   "size": 18
+   "size": 20,
+   "color": "ink"
   },
   {
-   "id": "demo-scribble",
+   "id": "wl-wave",
    "type": "stroke",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
+   "created": "2026-12-10T19:00:00.000Z",
    "points": [
     [
      706,
-     226
+     286
     ],
     [
-     742,
-     178
+     730,
+     266
     ],
     [
-     779,
-     236
+     754,
+     306
     ],
     [
-     817,
-     176
+     778,
+     266
     ],
     [
-     855,
-     238
-    ],
-    [
-     894,
-     184
+     802,
+     286
     ]
    ],
    "color": "ink",
-   "width": 2.6,
-   "opacity": 1
+   "width": 2
   },
   {
-   "id": "demo-todo",
+   "id": "wl-spark",
+   "type": "sticker",
+   "author": "user",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 940,
+   "y": 200,
+   "emoji": "✨",
+   "size": 48,
+   "rot": 0
+  },
+  {
+   "id": "wl-todo",
    "type": "note",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
-   "x": 704,
-   "y": 228,
-   "w": 240,
-   "h": 120,
-   "color": "#1a1c22",
-   "text": "**TODO**\nTitel für die Skizze finden",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 760,
+   "y": 360,
+   "w": 260,
+   "h": 150,
+   "text": "**Todo**\nFinde einen Titel für die Skizze.",
    "fill": "lilac"
   },
   {
-   "id": "demo-sticker",
-   "type": "sticker",
+   "id": "wl-c",
+   "type": "text",
    "author": "user",
-   "created": "2026-12-09T19:10:58.049Z",
-   "x": 946,
-   "y": 132,
-   "size": 46,
-   "rot": -6,
-   "emoji": "✨"
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 120,
+   "y": 480,
+   "w": 440,
+   "h": 70,
+   "text": "Skizziere einen Gedanken, schreib eine Notiz oder frag den Agenten.",
+   "size": 18,
+   "color": "ink"
   },
   {
-   "id": "egvc9ppv",
+   "id": "wl-wave2",
    "type": "stroke",
    "author": "user",
-   "created": "2026-12-09T19:43:34.493Z",
+   "created": "2026-12-10T19:00:00.000Z",
    "points": [
     [
-     353,
-     420
+     300,
+     620
     ],
     [
-     386,
-     399
+     330,
+     600
     ],
     [
-     417,
-     426
+     360,
+     630
     ],
     [
-     449,
-     394
+     390,
+     600
     ],
     [
-     481,
-     420
+     420,
+     620
     ]
    ],
    "color": "ink",
-   "width": 2.4,
-   "opacity": 1
+   "width": 2
   }
  ],
  "comments": [
   {
-   "id": "c8e8909cf",
-   "text": "Bitte den Pfeil und den TODO-Kasten prüfen.",
+   "id": "wlc1",
+   "text": "Bitte den Pfeil und die Todo-Notiz prüfen.",
    "by": "Agent",
    "color": "#ff5a36",
    "author": "user",
-   "created": "2026-12-09T19:43:06.140Z",
+   "created": "2026-12-10T18:10:00.000Z",
    "resolved": true
   },
   {
-   "id": "cd8b71e0a",
+   "id": "wlc2",
    "text": "Danke — ich habe den Pfeil verschoben.",
    "by": "Du",
    "color": "#ff5a36",
    "author": "user",
-   "created": "2026-12-09T19:43:18.626Z",
+   "created": "2026-12-10T18:12:00.000Z",
    "resolved": false
   }
  ]

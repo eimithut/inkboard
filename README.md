@@ -15,7 +15,7 @@ lesbare Textdatei in `boards/`.
 <a href="#starten"><img src="assets/badges/local-first.svg" alt="Local-first: no cloud, no accounts" height="64"></a>
 <a href="#aufbau"><img src="assets/badges/zero-dependencies.svg" alt="Zero dependencies: Node built-ins only" height="64"></a>
 
-![inkboard Startseite](docs/research/screenshots/craft-lobby-1440.png)
+![inkboard — ein Blatt, zwei Hände](docs/images/banner-de-1600x900.png)
 
 **Übergabe:** [HANDOFF.md](HANDOFF.md) · **UI-Research:** [docs/research](docs/research)
 
@@ -65,7 +65,13 @@ ist in `.gitignore`. Eine leere Vorlage liegt als `invites.example.json` bereit.
 - Keine Verläufe, kein Neon, kein 3D, keine Emoji-Icons in der Bedienleiste.
 - Die Vorher/Nachher-Seite liegt unter `limora-unslop-compare/index.html`.
 
-![Dunkles Blatt mit Notizen und Agentenfunke](docs/research/screenshots/craft-studio-dark-1440.png)
+| Launch-Woche | Studio-Notizen |
+| --- | --- |
+| ![Launch-Woche](docs/screenshots/launch-woche-1440.png) | ![Studio-Notizen](docs/screenshots/studio-notizen-1440.png) |
+
+| Willkommen | Mobil |
+| --- | --- |
+| ![Willkommen](docs/screenshots/willkommen-1440.png) | ![inkboard mobil](docs/screenshots/lobby-390.png) |
 
 **Das Blatt**
 

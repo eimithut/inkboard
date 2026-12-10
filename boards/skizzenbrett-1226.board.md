@@ -1,173 +1,150 @@
 ---
-title: "Skizzenbrett"
+title: "Studio-Notizen"
 owner: "user"
-theme: "dark"
+theme: "light"
 workspace: ""
 tools: ["select","pen","note","text","rect","ellipse","arrow","frame","sticker","eraser"]
 reactions: true
-created: "2026-12-09T19:06:42.172Z"
-updated: "2026-12-09T21:10:41.107Z"
-rev: 24
+created: "2026-12-10T19:00:00.000Z"
+updated: "2026-12-10T19:00:00.000Z"
+rev: 1
 ---
-# Skizzenbrett
+# Studio-Notizen
 
-Gemeinsames Blatt von Mensch und Agent. Der Block unten ist die Zeichenfläche;
-er lässt sich mit jedem Texteditor oder Agenten direkt bearbeiten.
+Ein Moodboard für die Arbeit vor der Arbeit.
 
 ```board
 {
  "version": 1,
  "elements": [
   {
-   "id": "demo-rect",
-   "type": "rect",
-   "author": "user",
-   "created": "2026-12-09T19:06:41.428Z",
-   "x": 120,
-   "y": 160,
-   "w": 250,
-   "h": 150,
-   "color": "ink",
-   "fill": "none",
-   "width": 2
-  },
-  {
-   "id": "demo-text-a",
+   "id": "sn-head",
    "type": "text",
    "author": "user",
-   "created": "2026-12-09T19:06:41.429Z",
-   "x": 152,
-   "y": 192,
-   "w": 190,
-   "h": 80,
-   "color": "ink",
-   "text": "**Session**\nMensch + Agent",
-   "size": 18
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 90,
+   "y": 70,
+   "w": 560,
+   "h": 70,
+   "text": "## Studio-Notizen\n**Mach Platz für die nächste Idee.**",
+   "size": 20,
+   "color": "ink"
   },
   {
-   "id": "demo-arrow",
-   "type": "arrow",
+   "id": "sn-frame",
+   "type": "frame",
    "author": "user",
-   "created": "2026-12-09T19:06:41.430Z",
-   "x": 370,
-   "y": 235,
-   "x2": 515,
-   "y2": 235,
-   "color": "ink",
-   "width": 2
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 80,
+   "y": 190,
+   "w": 450,
+   "h": 430,
+   "title": "Moodboard",
+   "color": "ink"
   },
   {
-   "id": "demo-text-b",
-   "type": "text",
-   "author": "user",
-   "created": "2026-12-09T19:06:41.430Z",
-   "x": 535,
-   "y": 208,
-   "w": 200,
-   "h": 80,
-   "color": "ink",
-   "text": "**Blatt**\nMarkdown + Tinte",
-   "size": 18
-  },
-  {
-   "id": "demo-scribble",
-   "type": "stroke",
-   "author": "user",
-   "created": "2026-12-09T19:06:41.430Z",
-   "points": [
-    [
-     706,
-     226
-    ],
-    [
-     742,
-     178
-    ],
-    [
-     779,
-     236
-    ],
-    [
-     817,
-     176
-    ],
-    [
-     855,
-     238
-    ],
-    [
-     894,
-     184
-    ]
-   ],
-   "color": "ink",
-   "width": 2.6,
-   "opacity": 1
-  },
-  {
-   "id": "demo-todo",
+   "id": "sn-a",
    "type": "note",
    "author": "user",
-   "created": "2026-12-09T19:06:41.430Z",
-   "x": 704,
-   "y": 228,
-   "w": 209,
-   "h": 120,
-   "color": "#1a1c22",
-   "text": "**TODO**\nTitel für die Skizze finden",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 104,
+   "y": 240,
+   "w": 250,
+   "h": 150,
+   "text": "**Palette**\nPapier · Tinte · Koralle · Salbei.",
+   "fill": "mint"
+  },
+  {
+   "id": "sn-b",
+   "type": "note",
+   "author": "user",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 104,
+   "y": 410,
+   "w": 250,
+   "h": 150,
+   "text": "**Schrift**\nRuhig, exakt, ein wenig warm.",
    "fill": "lilac"
   },
   {
-   "id": "demo-sticker",
+   "id": "sn-c",
+   "type": "text",
+   "author": "user",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 570,
+   "y": 220,
+   "w": 360,
+   "h": 70,
+   "text": "**Ein Blatt, das den Gedanken hält.**\nNotizen, Pfeile, Skizzen auf einer Fläche.",
+   "size": 20,
+   "color": "ink"
+  },
+  {
+   "id": "sn-wave",
+   "type": "stroke",
+   "author": "user",
+   "created": "2026-12-10T19:00:00.000Z",
+   "points": [
+    [
+     570,
+     380
+    ],
+    [
+     600,
+     350
+    ],
+    [
+     630,
+     390
+    ],
+    [
+     660,
+     350
+    ],
+    [
+     690,
+     380
+    ]
+   ],
+   "color": "ink",
+   "width": 2
+  },
+  {
+   "id": "sn-d",
+   "type": "note",
+   "author": "user",
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 760,
+   "y": 300,
+   "w": 260,
+   "h": 150,
+   "text": "**Als Nächstes**\nLandingpage skizzieren. Titel wählen.",
+   "fill": "yellow"
+  },
+  {
+   "id": "sn-spark",
    "type": "sticker",
    "author": "user",
-   "created": "2026-12-09T19:06:41.430Z",
-   "x": 946,
-   "y": 132,
-   "size": 46,
-   "rot": -6,
-   "emoji": "✨"
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 1000,
+   "y": 150,
+   "emoji": "✨",
+   "size": 48,
+   "rot": 0
   },
   {
-   "id": "edb0wcid",
+   "id": "sn-e",
    "type": "text",
    "author": "user",
-   "created": "2026-12-09T19:09:08.832Z",
-   "x": 424,
-   "y": 374,
-   "w": 320,
-   "h": 60,
-   "color": "#1a1c22",
-   "text": "",
-   "size": 18
-  },
-  {
-   "id": "eixfdhxz",
-   "type": "text",
-   "author": "user",
-   "created": "2026-12-09T19:18:47.274Z",
-   "x": 627,
-   "y": 15,
-   "w": 320,
-   "h": 60,
-   "color": "#1a1c22",
-   "text": "hallo was geht",
-   "size": 18
-  },
-  {
-   "id": "eumm27tb",
-   "type": "text",
-   "author": "user",
-   "created": "2026-12-09T19:18:53.467Z",
-   "x": 1072,
-   "y": 33,
-   "w": 320,
-   "h": 60,
-   "color": "#1a1c22",
-   "text": "",
-   "size": 18
+   "created": "2026-12-10T19:00:00.000Z",
+   "x": 570,
+   "y": 500,
+   "w": 420,
+   "h": 70,
+   "text": "Mach Platz für den ersten Entwurf.",
+   "size": 18,
+   "color": "ink"
   }
- ],
- "comments": []
+ ]
 }
 ```

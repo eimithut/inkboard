@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>inkboard banner</title>
+<link rel="stylesheet" href="../../public/style.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1600px; height: 900px; overflow: hidden; }
+  body { background: #f4f0e6; color: #1c1c1e; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  .stage { position: relative; width: 100%; height: 100%; }
+  .copy { position: absolute; left: 80px; top: 50%; width: 620px; transform: translateY(-50%); }
+  .wordmark { display: flex; align-items: center; gap: 12px; font-size: 31px; font-weight: 600; letter-spacing: -0.03em; }
+  .logo-mark { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 6px 14px -8px rgba(28,28,30,.55); }
+  h1 { margin: 38px 0 20px; font-size: 68px; line-height: 1.02; letter-spacing: -0.045em; font-weight: 500; max-width: 620px; }
+  .sub { margin: 0; max-width: 560px; color: #575249; font-size: 20px; line-height: 1.55; }
+  .meta { display: flex; gap: 10px; align-items: center; margin-top: 28px; color: #6f6a61; font-family: var(--mono); font-size: 12.5px; }
+  .meta i { width: 4px; height: 4px; border-radius: 1px; background: #b8472f; display: inline-block; }
+  .hero { position: absolute; right: 80px; top: 70px; width: 720px; margin: 0; border-radius: 24px; overflow: hidden; border: 1px solid rgba(28,28,30,.14); box-shadow: 0 30px 60px -40px rgba(28,28,30,.55); }
+  .hero img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 78% center; }
+  .window { position: absolute; left: 720px; top: 442px; margin: 0; width: 700px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(28,28,30,.18); background: #141516; box-shadow: 0 30px 60px -32px rgba(28,28,30,.6); }
+  .window img { display: block; width: 100%; }
+  body.social, body.social html { width: 1280px; height: 640px; }
+  body.social .copy { left: 60px; width: 500px; }
+  body.social .wordmark { font-size: 25px; gap: 10px; }
+  body.social .logo-mark { width: 29px; height: 29px; }
+  body.social h1 { margin: 28px 0 15px; font-size: 49px; max-width: 500px; }
+  body.social .sub { font-size: 16.5px; max-width: 460px; }
+  body.social .meta { margin-top: 20px; font-size: 10.5px; gap: 7px; }
+  body.social .hero { right: 60px; top: 50px; width: 560px; border-radius: 20px; }
+  body.social .window { left: 540px; top: 268px; width: 560px; border-radius: 12px; }
+  body.social .spark { right: 626px; top: 34px; width: 8px; height: 8px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="copy">
+    <div class="wordmark"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1c1c1e"/><path d="M8.6 23.4c-.5.6-1.5 0-1.2-.7l3.2-9.4L21.9 5.2c1.5-1.5 3.9-1.5 5.4 0s1.5 3.9 0 5.4l-9.6 10.7-9.1 2.1z" fill="#f4f0e6"/><path d="M18.8 9.8l3.9 3.9" stroke="#1c1c1e" stroke-width="1.2"/><circle cx="12.6" cy="19.4" r="1.4" fill="#b8472f"/></svg></span>inkboard</div>
+    <h1>Ein Blatt,<br>zwei Hände.</h1>
+    <p class="sub">Eine lokale Fläche für dich und deinen Agenten. Notizen, Skizzen und ein sichtbarer Mitarbeiter auf einem Markdown-Blatt.</p>
+    <div class="meta"><span>Lokal</span><i></i><span>Markdown-Dateien</span><i></i><span>Keine Abhängigkeiten</span></div>
+  </div>
+  <figure class="hero"><img src="../../public/images/hero-desk.webp" alt="A hand-drawn paper desk"></figure>
+  <figure class="window"><img src="../screenshots/launch-woche-1440.png" alt="inkboard Launch-Woche"></figure>
+</div>
+<script>
+  if (location.search.includes('social')) document.body.classList.add('social');
+</script>
+</body>
+</html>
