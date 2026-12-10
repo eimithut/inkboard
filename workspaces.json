@@ -1,0 +1,16 @@
+{
+  "workspaces": [
+    {
+      "id": "we33719dc",
+      "name": "Produkt",
+      "color": "coral",
+      "created": "2026-12-09T19:34:16.853Z"
+    },
+    {
+      "id": "w31966ef2",
+      "name": "Research",
+      "color": "coral",
+      "created": "2026-12-09T19:43:51.441Z"
+    }
+  ]
+}

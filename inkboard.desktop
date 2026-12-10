@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=inkboard
+GenericName=Gemeinsames Blatt
+Comment=Markdown, Skizzen und Agenten auf einem Blatt
+Exec=/path/to/inkboard/start.sh
+Icon=/path/to/inkboard/public/icon.svg
+Terminal=false
+Categories=Office;
+Keywords=board;canvas;markdown;agent;sketch;
+StartupNotify=true

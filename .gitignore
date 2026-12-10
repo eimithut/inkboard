@@ -1,0 +1,9 @@
+node_modules/
+invites.json
+*.log
+.DS_Store
+__pycache__/
+.venv/
+.env
+.env.*
+boards/test-*.board.md

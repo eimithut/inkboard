@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>inkboard</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231c1c1e'/><path d='M8 24.5c-.6.6-1.6 0-1.3-.8l3.5-9.7 11-11.2c1.6-1.6 4.1-1.6 5.7 0s1.6 4.1 0 5.7L15.8 22.7 8 24.5z' fill='%23f4f0e6'/><path d='M18 9.5l4.5 4.5' stroke='%231c1c1e' stroke-width='1.2'/><circle cx='12.3' cy='19.3' r='1.5' fill='%23b8472f'/></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-select" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.6 2.8c-.7-.3-1.4.4-1.2 1.1l5.2 15c.2.7 1.2.8 1.6.1l2.4-4.9c.1-.3.4-.5.7-.6l5.6-1.3c.8-.2 1-1.2.4-1.7L5.6 2.8z"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M5.2 18.8c-.2.6.4 1.1 1 1l6.4-1.7 6.9-6.9c1.3-1.3 1.3-3.4 0-4.7s-3.4-1.3-4.7 0l-7.9 6.2-1.7 6.1z"/><path d="M10.2 7.8l6 6M7.2 14.8l2.2 2.2"/><circle cx="9.1" cy="15.1" r="1.1" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 3.5h8.4L19 9.1v11.4H5z"/><path fill="currentColor" stroke="none" d="M13.4 3.5v5.6H19z"/><path d="M8 12.2h8M8 15.8h5.6"/></symbol>
+      <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 5.5h14M12 5.5v13M8.6 18.5h6.8M5 5.5v2M19 5.5v2"/></symbol>
+      <symbol id="i-rect" viewBox="0 0 24 24"><path d="M4.8 6.2h14.4v11.6H4.8z"/><path d="M4.8 6.2l3 3M19.2 17.8l-3-3"/></symbol>
+      <symbol id="i-ellipse" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0z"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><path d="M12.9 11.1l3.4-3.4"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 19.5L19 5"/><path d="M9.5 5H19v9.5"/></symbol>
+      <symbol id="i-sticker" viewBox="0 0 24 24"><path d="M12 3.2c.9 0 1.5.7 2.1 1.3.5.5 1.4.4 2 .7.7.3 1 1.1 1.4 1.8.4.6 1.1.9 1.4 1.7.3.8-.1 1.6-.2 2.4-.1.8.4 1.6.2 2.3-.2.7-.9 1.2-1.4 1.9-.4.6-.4 1.5-1 2.1-.6.6-1.5.4-2.2.6-.8.2-1.4.9-2.1 1-.8.1-1.6-.5-2.3-.7-.8-.2-1.7 0-2.3-.4-.7-.4-1-1.3-1.4-2-.4-.7-1.2-1.1-1.4-1.9-.2-.8.3-1.6.4-2.4.1-.8-.3-1.6 0-2.4.3-.8 1.1-1.2 1.7-1.8.6-.6.9-1.5 1.6-1.9.7-.4 1.6-.1 2.4-.2.7-.1 1.2-.6 1.9-.6z"/><path fill="currentColor" stroke="none" d="M12 7.3l1.2 2.6 2.8.4-2 1.9.5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-1.9 2.8-.4z"/></symbol>
+      <symbol id="i-eraser" viewBox="0 0 24 24"><path d="M4.4 16.6l7.1-7.1 6 6-4.4 4.4H8.2l-3.8-3.3z"/><path d="M8.7 12.3l6 6M13.1 19.9h6"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M19.5 12H5.2M11 6.2L5.2 12l5.8 5.8"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.2v13.6M5.2 12h13.6"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path d="M7.5 12h9"/><circle cx="10.2" cy="12" r="1.1" fill="currentColor" stroke="none"/><path d="M14.5 9.5h2M14.5 14.5h2"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7.5h15M9 7.5V4.2h6v3.3M6.5 7.5l.8 12.3h9.4l.8-12.3M10 11v5.5M14 11v5.5"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.5 12h13"/></symbol>
+      <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4.5 9.5V4.5h5M19.5 9.5V4.5h-5M4.5 14.5v5h5M19.5 14.5v5h-5"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><circle cx="17.5" cy="5.5" r="2.4"/><circle cx="6.5" cy="12" r="2.4"/><circle cx="17.5" cy="18.5" r="2.4"/><path d="M8.7 10.9l6.5-3.9M8.7 13.1l6.5 3.9"/></symbol>
+      <symbol id="i-comment" viewBox="0 0 24 24"><path d="M5 4.5h14v12H9.5l-4.5 3.2z"/><path d="M8.5 8.7h7M8.5 12h4.5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 6.5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-frame" viewBox="0 0 24 24"><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/><path d="M8 8h8M8 8v3"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.7"/><path d="M4 5v4h4"/><path d="M12 8v5l3 2"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19h14"/></symbol>
+    </defs>
+  </svg>
+
+  <div id="lobby" class="screen">
+    <div class="lobby-inner">
+      <header class="lobby-head">
+        <div class="hero-copy">
+          <div class="wordmark"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1c1c1e"/><path d="M8.6 23.4c-.5.6-1.5 0-1.2-.7l3.2-9.4L21.9 5.2c1.5-1.5 3.9-1.5 5.4 0s1.5 3.9 0 5.4l-9.6 10.7-9.1 2.1z" fill="#f4f0e6"/><path d="M18.8 9.8l3.9 3.9" stroke="#1c1c1e" stroke-width="1.2"/><circle cx="12.6" cy="19.4" r="1.4" fill="#b8472f"/></svg></span>inkboard</div>
+          <h1 class="hero-title">Ein Blatt, das wir beide beschreiben</h1>
+          <p class="hero-sub">Schreib, skizziere und plane mit einem Agenten, der wirklich auf dem Blatt arbeitet. Alles bleibt auf deinem Rechner.</p>
+          <div class="hero-actions">
+            <button id="new-board" class="btn primary"><svg class="icon"><use href="#i-plus"/></svg> Neues Blatt</button>
+            <button id="new-workspace" class="btn ghost"><svg class="icon"><use href="#i-plus"/></svg> Neue Mappe</button>
+          </div>
+          <p id="hero-meta" class="hero-meta"></p>
+          <p id="lobby-context" class="guest-context hidden"></p>
+        </div>
+        <figure class="hero-art">
+          <img src="/images/hero-desk.webp" alt="Ein von Hand gezeichneter Schreibtisch mit Papier, Haftnotizen, Füller, Bleistift und einem kleinen Funken.">
+        </figure>
+      </header>
+
+      <section class="boards">
+        <div class="section-head">
+          <h2>Deine Blätter <span id="board-total" class="count"></span></h2>
+        </div>
+        <div id="board-grid" class="board-grid"></div>
+      </section>
+
+      <footer class="lobby-foot">
+        Läuft lokal · liegt in <code>boards/</code> · <span id="lobby-health">prüfe Server</span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="studio" class="screen hidden">
+    <header id="topbar">
+      <button id="back" class="icon-btn" title="Zur Lobby" aria-label="Zur Lobby">
+        <svg class="icon"><use href="#i-back"/></svg>
+      </button>
+      <div class="topbar-title">
+        <h1 id="board-title">Blatt</h1>
+        <div class="meta-row">
+          <span id="owner-chip" class="chip"></span>
+          <span id="board-count" class="muted"></span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div id="presence" class="presence"></div>
+        <button id="share-btn" class="btn ghost" title="Einladungslink erzeugen">
+          <svg class="icon"><use href="#i-share"/></svg><span>Teilen</span>
+        </button>
+        <button id="export-btn" class="btn ghost" title="Blatt exportieren">
+          <svg class="icon"><use href="#i-download"/></svg><span>Export</span>
+        </button>
+        <button id="comments-btn" class="btn ghost" title="Kommentare">
+          <svg class="icon"><use href="#i-comment"/></svg><span>Kommentare</span><span id="comment-count" class="count-badge hidden">0</span>
+        </button>
+        <button id="analyze" class="btn ghost sparkle" title="Agent öffnen">
+          <svg class="icon"><use href="#i-scan"/></svg><span>Agent</span>
+        </button>
+        <button id="settings-btn" class="icon-btn" title="Einstellungen" aria-label="Einstellungen">
+          <svg class="icon"><use href="#i-settings"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="rail" class="rail" role="toolbar" aria-label="Werkzeuge"></div>
+
+    <div id="stage">
+      <canvas id="ink"></canvas>
+      <div id="world" data-tool="select"></div>
+      <canvas id="ui"></canvas>
+
+      <div id="agent-status" class="agent-status hidden" role="status"></div>
+      <div id="ghost-bar" class="ghost-bar hidden">
+        <span class="ghost-dot" aria-hidden="true"></span>
+        <span id="ghost-text">Agent-Vorschlag</span>
+        <button type="button" id="ghost-apply" class="btn primary small">Übernehmen</button>
+        <button type="button" id="ghost-discard" class="btn small">Verwerfen</button>
+      </div>
+
+      <div id="empty" class="empty hidden">
+        <div class="empty-card">
+          <div class="empty-art" aria-hidden="true">
+            <img class="empty-art-paper" src="/images/icons/icon-paper.png" alt="">
+            <img class="empty-art-sticky" src="/images/icons/icon-sticky.png" alt="">
+            <img class="empty-art-spark" src="/images/icons/icon-spark.png" alt="">
+          </div>
+          <div class="empty-kicker">Leeres Blatt</div>
+          <h2>Fang einfach an</h2>
+          <p>Zeichne, schreib eine Notiz oder frag den Agenten.</p>
+          <button id="empty-analyze" class="btn primary"><svg class="icon"><use href="#i-scan"/></svg> Agent fragen</button>
+          <p class="empty-hint">Tipp: <kbd>P</kbd> Stift · <kbd>N</kbd> Notiz · <kbd>V</kbd> Auswählen</p>
+        </div>
+      </div>
+
+      <div id="format-bar" class="format-bar hidden" role="toolbar" aria-label="Text formatieren">
+        <button type="button" data-format="h2" title="Überschrift">Titel</button>
+        <button type="button" data-format="bold" title="Fett"><strong>B</strong></button>
+        <button type="button" data-format="italic" title="Kursiv"><em>I</em></button>
+        <button type="button" data-format="bullet" title="Aufzählung">Liste</button>
+        <button type="button" data-format="task" title="Checkliste">Checkliste</button>
+        <button type="button" data-format="code" title="Code">Code</button>
+        <span class="format-sep"></span>
+        <button type="button" data-format="done">Fertig</button>
+      </div>
+
+      <div id="agent-layer" aria-hidden="true">
+        <div id="agent-cursor" class="hidden">
+          <svg class="agent-pointer" viewBox="0 0 24 24">
+            <path d="M4 2.2l15.6 8-7 1.5-3 6.7z" />
+          </svg>
+          <span class="agent-tag">Agent</span>
+          <div id="agent-bubble" class="agent-bubble hidden">
+            <div class="bubble-text"></div>
+          </div>
+        </div>
+      </div>
+      <div id="guest-layer" class="guest-layer" aria-hidden="true"></div>
+    </div>
+
+    <div id="zoombar" class="zoombar">
+      <button id="zoom-out" class="icon-btn small" title="Verkleinern" aria-label="Verkleinern"><svg class="icon"><use href="#i-minus"/></svg></button>
+      <button id="zoom-label" class="zoom-label" title="Auf Inhalt einpassen">100 %</button>
+      <button id="zoom-in" class="icon-btn small" title="Vergrößern" aria-label="Vergrößern"><svg class="icon"><use href="#i-plus"/></svg></button>
+      <span class="zoom-sep"></span>
+      <button id="zoom-fit" class="icon-btn small" title="Alles einpassen" aria-label="Alles einpassen"><svg class="icon"><use href="#i-fit"/></svg></button>
+    </div>
+
+    <div id="hintbar" class="hintbar"></div>
+
+    <aside id="settings" class="drawer" aria-label="Einstellungen" aria-hidden="true" inert>
+      <div class="drawer-head">
+        <h2>Einstellungen</h2>
+        <button id="close-settings" class="icon-btn small" aria-label="Schließen"><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="drawer-body">
+        <div class="setting">
+          <label for="set-title">Name</label>
+          <input id="set-title" maxlength="80" autocomplete="off">
+        </div>
+
+        <div class="setting">
+          <label>Blattfarbe</label>
+          <div class="seg" id="set-theme">
+            <button data-theme="light"><span class="swatch light"></span> Hell</button>
+            <button data-theme="dark"><span class="swatch dark"></span> Dunkel</button>
+          </div>
+        </div>
+
+        <div class="setting">
+          <label>Werkzeuge <span id="tool-count" class="muted"></span></label>
+          <div id="set-tools" class="tool-grid"></div>
+          <p class="hint">Mindestens eines bleibt immer aktiv.</p>
+        </div>
+
+        <div class="setting owner-box">
+          <label>Inhaber</label>
+          <div class="owner-line">
+            <span id="owner-name" class="owner-name"></span>
+            <span class="owner-badge" id="owner-badge"></span>
+          </div>
+          <button id="give-owner" class="btn small outline">An Agent übergeben</button>
+          <p class="hint" id="owner-hint"></p>
+        </div>
+
+        <div class="setting danger-zone">
+          <button id="delete-board" class="btn small danger"><svg class="icon"><use href="#i-trash"/></svg> Blatt löschen</button>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="comments" class="drawer comments-drawer" aria-label="Zusammenarbeit" aria-hidden="true" inert>
+      <div class="drawer-head">
+        <div>
+          <h2>Zusammenarbeit</h2>
+          <p class="drawer-sub">Kommentare und Verlauf</p>
+        </div>
+        <button id="close-comments" class="icon-btn small" aria-label="Schließen"><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="seg drawer-tabs" id="collab-tabs" role="tablist">
+        <button type="button" role="tab" data-tab="comments" class="active" aria-selected="true">Kommentare <span id="comment-tab-count" class="count-badge hidden">0</span></button>
+        <button type="button" role="tab" data-tab="activity" aria-selected="false">Verlauf</button>
+      </div>
+      <div id="comment-filter" class="comment-filter hidden">
+        <span id="comment-filter-label"></span>
+        <button type="button" id="comment-filter-clear">Alle anzeigen</button>
+      </div>
+      <div id="comment-list" class="comment-list"></div>
+      <div id="activity-list" class="activity-list hidden"></div>
+      <div class="comment-compose" id="comment-compose">
+        <textarea id="comment-input" rows="2" placeholder="Kommentar schreiben" maxlength="2000"></textarea>
+        <div class="compose-row">
+          <span id="comment-identity" class="muted"></span>
+          <button id="comment-send" class="btn primary small">Senden</button>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="assistant" class="drawer assistant-drawer" aria-label="Agent" aria-hidden="true" inert>
+      <div class="drawer-head">
+        <div class="assistant-head">
+          <img class="agent-spark" src="/images/icons/icon-spark.png" alt="">
+          <div>
+            <h2>Agent</h2>
+            <p id="assistant-model" class="assistant-model"></p>
+          </div>
+        </div>
+        <button id="close-assistant" class="icon-btn small" aria-label="Schließen"><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <div id="assistant-log" class="assistant-log"></div>
+      <div class="assistant-quick" id="assistant-quick">
+        <button type="button" data-prompt="Lies das Blatt und sag mir, was du siehst, was fehlt und was der nächste Schritt ist.">Blatt lesen</button>
+        <button type="button" data-prompt="Was ist der nächste konkrete Schritt? Schreib ihn als Notiz aufs Blatt.">Nächster Schritt</button>
+        <button type="button" data-prompt="Entwirf einen Plan für dieses Vorhaben und schreib ihn aufs Blatt.">Plan entwerfen</button>
+        <button type="button" data-prompt="/skizze">Skizze deuten</button>
+      </div>
+      <div class="assistant-compose">
+        <div id="assistant-slash" class="slash-menu hidden"></div>
+        <textarea id="assistant-input" rows="2" placeholder="Frage an den Agenten" maxlength="2000"></textarea>
+        <div class="compose-row">
+          <span class="muted">Echtes Modell · OpenCode</span>
+          <button id="assistant-send" class="btn primary small">Senden</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="/md.js"></script>
+  <script src="/editor-text.js"></script>
+  <script src="/slash.js"></script>
+  <script src="/export.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

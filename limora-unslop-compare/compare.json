@@ -1,0 +1,16 @@
+{
+  "title": "inkboard",
+  "line": "Ein gemeinsames Blatt für Mensch und Agent",
+  "steps": [
+    { "label": "Hero", "count": 1, "text": "Der Schreibtisch zieht auf die Startseite und gibt der Seite eine eigene Bildwelt." },
+    { "label": "Icons", "count": 6, "text": "Papier, Haftnotiz, Füller, Bleistift, Büroklammer und Funke ersetzen generische Leerzustände." },
+    { "label": "Chrome", "count": 1, "text": "Die Radial-Verläufe sind raus; Papier und Tinte bleiben ruhig." },
+    { "label": "Mobile", "count": 1, "text": "Hero stapelt sich, die Bereichsüberschrift bricht nicht mehr um, der Kopf bleibt kompakt." },
+    { "label": "Craft", "count": 1, "text": "Ruhigere Schriftschnitte, lesbare Meta-Texte, ein Fokusring und volle mobile Schubladen." }
+  ],
+  "images": [
+    { "label": "Hero", "count": 1 },
+    { "label": "Objekte", "count": 6 }
+  ],
+  "limora": "Papierwerkstatt: ein gezeichneter Schreibtisch und sechs Papier-/Tintenobjekte, in warmem Papier, Tinte und einem Korallenfunken."
+}
