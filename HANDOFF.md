@@ -3,6 +3,7 @@
 **Stand:** 10. Dezember 2026  
 **Projektordner:** `/home/eimithut/Documents/inkboard`  
 **App-URL:** http://127.0.0.1:4780  
+**Repository:** https://github.com/eimithut/inkboard  
 **Version:** 0.3.0
 
 ## Kurzfassung
