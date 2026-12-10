@@ -6,7 +6,7 @@ Rahmen und Gäste, die nur den Ausschnitt sehen, für den ihr Link gilt.
 Die App läuft lokal, ohne Abhängigkeiten im Code, und speichert jedes Board als
 lesbare Textdatei in `boards/`.
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![version](https://img.shields.io/badge/version-0.3.0-green.svg)](package.json)
 [![node](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)](package.json)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](package.json)
@@ -302,7 +302,7 @@ Playwright. Der Workflow liegt in
 
 ## Lizenz
 
-Apache License 2.0. Siehe [LICENSE](LICENSE) und [NOTICE](NOTICE).
+MIT License. Siehe [LICENSE](LICENSE).
 
 Die UI-Überarbeitung folgt der Unslop-Methode von Damir Sokolovsky
 ([@heydamir](https://x.com/heydamir), CC BY 4.0). Hero und die sechs
