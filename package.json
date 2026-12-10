@@ -18,6 +18,6 @@
     "app": "./start.sh",
     "dev": "node --watch server.mjs",
     "seed": "node seed.mjs",
-    "test": "node --test test/"
+    "test": "node --test test/*.test.mjs"
   }
 }
